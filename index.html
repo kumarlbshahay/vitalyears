@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitalyears Montessori School</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container-fluid px-3">
+      <div class="row align-items-center">
+        <div class="col-md-7 d-none d-md-block">
+          <div class="marquee-wrap">
+            <span class="marquee-text">🎉 Admissions Open 2025–26 &nbsp;|&nbsp; 🌟 Holistic Montessori Education
+              &nbsp;|&nbsp; 📞 Call: +91 98454 98118 &nbsp;|&nbsp; 🎨 Arts, Music &amp; Movement every day &nbsp;|&nbsp;
+              🏆 Award-winning Montessori School in Bangalore</span>
+          </div>
+        </div>
+        <div class="col-12 col-md-5 text-md-end">
+          <span class="me-3"><i class="bi bi-telephone-fill me-1"></i>+91 98454 98118
+          </span>
+          <span><i class="bi bi-envelope-fill me-1"></i>vitalyearsmontessori@gmail.com</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="main-nav navbar navbar-expand-lg">
+    <div class="container-fluid px-3">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <img src="images/VitalYears_logo.png" alt="Vitalyears Montessori School" style="max-height: 70px; width: auto;">
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <i class="bi bi-list fs-4" style="color:var(--orange)"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why-us">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-link nav-enquire-btn">Enquire Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SLIDER -->
+  <section class="hero-slider" id="home">
+    <button class="slider-arrow prev" onclick="slideGo(-1)"><i class="bi bi-chevron-left"></i></button>
+    <button class="slider-arrow next" onclick="slideGo(1)"><i class="bi bi-chevron-right"></i></button>
+
+    <div class="hero-slide slide-1">
+      <div class="container">
+        <div class="row align-items-center slide-content">
+          <div class="col-lg-6 col-md-6 mb-4 mb-md-0">
+            <div class="slide-badge">🌟 Admissions Open 2025–26</div>
+            <h1>Where <span class="ho">Little Minds</span><br />Grow Big Dreams</h1>
+            <p>Step into the colourful, joyful spaces of Vitalyears Montessori — where curiosity leads and every child
+              shines.</p>
+            <a href="#contact" class="btn-ora">Enquire Now</a>
+            <a href="#programs" class="btn-out-ora">Our Programs</a>
+          </div>
+          <div class="col-lg-6 col-md-6">
+            <div class="hero-img-wrap">
+              <img class="hero-main-img" src="images/vitalmontassi/img_1.png"
+                alt="Vitalyears Montessori Quality Environment" />
+              <div class="hero-float-card card-tl">
+                <div class="fc-icon">👩‍🏫</div>
+                <div>Expert Teachers</div>
+                <div class="fc-num">15+ Yrs</div>
+              </div>
+              <div class="hero-float-card card-br">
+                <div class="fc-icon">🏆</div>
+                <div>Happy Families</div>
+                <div class="fc-num">500+</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-slide slide-2" style="display:none">
+      <div class="container">
+        <div class="row align-items-center slide-content">
+          <div class="col-lg-6 col-md-6 mb-4 mb-md-0">
+            <div class="slide-badge blue">🎨 Creative Learning</div>
+            <h1>Learning Through <span class="hb">Play &amp;</span><br /><span class="hb">Exploration</span></h1>
+            <p>Our Montessori approach lets children discover, create and grow at their own pace in a beautifully
+              prepared environment.</p>
+            <a href="#gallery" class="btn-ora">See Gallery</a>
+            <a href="#why-us" class="btn-out-ora">Why Choose Us</a>
+          </div>
+          <div class="col-lg-6 col-md-6">
+            <div class="hero-img-wrap">
+              <img class="hero-main-img" src="images/vitalmontassi/img_2.png" alt="Children Group Activity" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-slide slide-3" style="display:none">
+      <div class="container">
+        <div class="row align-items-center slide-content">
+          <div class="col-lg-6 col-md-6 mb-4 mb-md-0">
+            <div class="slide-badge green">🌿 Nature &amp; Outdoors</div>
+            <h1>Nurturing <span class="hg">Happy</span><br />&amp; <span class="hg">Confident</span> Kids</h1>
+            <p>From outdoor garden play to sensorial activities — every experience at Vitalyears is designed to spark
+              joy and curiosity.</p>
+            <a href="#contact" class="btn-ora">Book a Visit</a>
+            <a href="#programs" class="btn-out-ora">Explore Programs</a>
+          </div>
+          <div class="col-lg-6 col-md-6">
+            <div class="hero-img-wrap">
+              <img class="hero-main-img" src="images/vitalmontassi/img_4.png" alt="Discovery Zone" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slider-controls">
+      <button class="slider-dot active" onclick="slideSet(0)"></button>
+      <button class="slider-dot" onclick="slideSet(1)"></button>
+      <button class="slider-dot" onclick="slideSet(2)"></button>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="container-fluid">
+      <div class="row g-0">
+        <div class="col-6 col-md-3">
+          <div class="stat-box">
+            <h3>500+</h3>
+            <p>Happy Families</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-box">
+            <h3>15+</h3>
+            <p>Years of Excellence</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-box">
+            <h3>18</h3>
+            <p>Expert Educators</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-box">
+            <h3>100%</h3>
+            <p>Child-Centred</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="programs-section" id="programs">
+    <div class="container">
+      <div class="text-center mb-5">
+        <div class="sec-label">🎓 What We Offer</div>
+        <div class="sec-title">Our <span>Programs</span></div>
+        <p class="sec-desc mx-auto">Age-appropriate Montessori programs designed to nurture every dimension of your
+          child's development.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="prog-card">
+            <div class="prog-card-img">
+              <img src="images/vitalmontassi/img_5.png" alt="Toddler Activity">
+            </div>
+            <div class="prog-card-body">
+              <span class="prog-age-tag" style="background:var(--orange)">Ages 1.5 – 2.5 yrs</span>
+              <h5>Toddler Program</h5>
+              <p>Gentle introduction to the Montessori environment through sensory play and exploration.</p>
+              <a href="#contact" class="prog-link">Learn More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="prog-card">
+            <div class="prog-card-img">
+              <img src="images/vitalmontassi/img_6.png" alt="Casa dei Bambini Activity">
+            </div>
+            <div class="prog-card-body">
+              <span class="prog-age-tag" style="background:var(--blue)">Ages 2.5 – 3.5 yrs</span>
+              <h5>Casa dei Bambini</h5>
+              <p>Children's House — a prepared environment where children lead their own learning journey.</p>
+              <a href="#contact" class="prog-link">Learn More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="prog-card">
+            <div class="prog-card-img">
+              <img src="images/vitalmontassi/img_7.png" alt="Pre-Primary Activity">
+            </div>
+            <div class="prog-card-body">
+              <span class="prog-age-tag" style="background:var(--green)">Ages 3.5 – 5 yrs</span>
+              <h5>Pre-Primary</h5>
+              <p>Language, maths, science and cultural activities in an enriched Montessori classroom.</p>
+              <a href="#contact" class="prog-link">Learn More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="prog-card">
+            <div class="prog-card-img">
+              <img src="images/vitalmontassi/img_8.png" alt="Kindergarten Activity">
+            </div>
+            <div class="prog-card-body">
+              <span class="prog-age-tag" style="background:var(--purple)">Ages 5 – 6 yrs</span>
+              <h5>Kindergarten</h5>
+              <p>School-readiness through advanced Montessori work, group projects and creative arts.</p>
+              <a href="#contact" class="prog-link">Learn More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-section" id="why-us">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <div class="why-img-side">
+            <img class="why-big-img" src="images/vitalmontassi/img_4.png" alt="Vitalyears Students Activity" />
+            <div class="why-badge-float">
+              <div style="font-size:1.6rem">🏆</div>
+              <div>Award Winning</div><small>Montessori School</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="sec-label">⭐ Why Choose Us</div>
+          <div class="sec-title">The <span>Vitalyears</span> Difference</div>
+          <p class="sec-desc mb-4">We believe every child is unique. Our approach nurtures individuality, creativity and
+            a lifelong love of learning.</p>
+          <div class="why-point">
+            <div class="why-icon" style="background:#FFF0D8">🧑‍🏫</div>
+            <div>
+              <h6>Trained Montessori Educators</h6>
+              <p>All our teachers are AMI/AMS certified with years of hands-on Montessori experience.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-icon" style="background:#CCF2FF">🌿</div>
+            <div>
+              <h6>Prepared Natural Environment</h6>
+              <p>Beautiful, child-sized spaces with real Montessori materials and access to outdoor gardens.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-icon" style="background:#CCFFD8">🎵</div>
+            <div>
+              <h6>Arts, Music &amp; Movement</h6>
+              <p>Daily creative expression through music, dance, painting and storytelling for holistic growth.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-icon" style="background:#F0E8FF">🤝</div>
+            <div>
+              <h6>Strong Parent Partnership</h6>
+              <p>Regular updates, parent workshops and open communication keep you involved every step.</p>
+            </div>
+          </div>
+          <a href="#contact" class="btn-ora mt-2">Schedule a Visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="text-center mb-4">
+        <div class="sec-label">📸 Our Spaces</div>
+        <div class="sec-title">Life at <span>Vitalyears</span></div>
+        <p class="sec-desc mx-auto">Peek inside our joyful classrooms, play areas and creative spaces.</p>
+      </div>
+      <!-- Gallery filters removed as per request -->
+      <div class="row g-3" id="galGrid">
+        <!-- JS will populate these -->
+      </div>
+      <div class="text-center mt-5">
+        <a href="gallery.html" class="btn btn-primary rounded-pill px-5 py-3 fw-bold">View Full Gallery (40
+          Photos) <i class="bi bi-arrow-right ms-2"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testi-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <div class="sec-label">💬 Parent Stories</div>
+        <div class="sec-title">What <span>Families</span> Say</div>
+        <p class="sec-desc mx-auto">Real stories from parents whose children have blossomed at Vitalyears.</p>
+      </div>
+      <div class="testi-carousel-wrapper">
+        <div id="testiCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                  <div class="testi-card">
+                    <div class="testi-quote">"</div>
+                    <div class="testi-stars">★★★★★</div>
+                    <p>Vitalyears has transformed my daughter. She comes home every day excited to share what she
+                      learned. The teachers are incredibly caring and skilled.</p>
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="testi-avatar">👩</div>
+                      <div>
+                        <div class="testi-name">Priya Sharma</div>
+                        <div class="testi-role">Parent of Aanya, Age 4</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 d-none d-lg-block">
+                  <div class="testi-card">
+                    <div class="testi-quote">"</div>
+                    <div class="testi-stars">★★★★★</div>
+                    <p>The Montessori method here is authentic. My son has developed incredible concentration and
+                      independence. Best decision we ever made for his early education.</p>
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="testi-avatar">👨</div>
+                      <div>
+                        <div class="testi-name">Rajesh Kumar</div>
+                        <div class="testi-role">Parent of Arjun, Age 5</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 d-none d-lg-block">
+                  <div class="testi-card">
+                    <div class="testi-quote">"</div>
+                    <div class="testi-stars">★★★★★</div>
+                    <p>The environment is so warm and nurturing. My twins love going to school every single day. I can
+                      see the joy on their faces and confidence in their actions.</p>
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="testi-avatar">👩</div>
+                      <div>
+                        <div class="testi-name">Meena Iyer</div>
+                        <div class="testi-role">Parent of Twins, Age 3</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                  <div class="testi-card">
+                    <div class="testi-quote">"</div>
+                    <div class="testi-stars">★★★★★</div>
+                    <p>Excellent school with highly dedicated teachers. My child's social skills have improved
+                      dramatically since joining Vitalyears.</p>
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="testi-avatar">👨</div>
+                      <div>
+                        <div class="testi-name">Suresh Raina</div>
+                        <div class="testi-role">Parent of Kabir, Age 2.5</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 d-none d-lg-block">
+                  <div class="testi-card">
+                    <div class="testi-quote">"</div>
+                    <div class="testi-stars">★★★★★</div>
+                    <p>The best Montessori in the area. The curriculum is well-structured and the staff is very
+                      supportive and communicative.</p>
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="testi-avatar">👩</div>
+                      <div>
+                        <div class="testi-name">Anitha S.</div>
+                        <div class="testi-role">Parent of Diya, Age 4.5</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#testiCarousel" data-bs-slide="prev">
+            <span class="testi-arrow" aria-hidden="true"><i class="bi bi-chevron-left"></i></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testiCarousel" data-bs-slide="next">
+            <span class="testi-arrow" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FIND -->
+  <section class="find-section" id="contact">
+    <div class="container position-relative">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="sec-label">📍 Get In Touch</div>
+          <div class="sec-title">Visit <span>Vitalyears</span></div>
+          <p class="sec-desc mb-4">We'd love to show you around! Schedule a visit and we'll get back within 24 hours.
+          </p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Vitalyears+Montessori+Kasavanahalli+Sarjapur+Road+Bangalore"
+            target="_blank" class="find-info-item text-decoration-none text-dark">
+            <div class="find-info-icon">📍</div>
+            <div>
+              <h6>Our Location</h6>
+              <p class="mb-0">R1 owners court layout west kasavanahalli sarjapur road Bangalore , Bangalore, India,
+                560035</p>
+            </div>
+          </a>
+          <a href="tel:+919845498118" class="find-info-item text-decoration-none text-dark">
+            <div class="find-info-icon">📞</div>
+            <div>
+              <h6>Call Us</h6>
+              <p class="mb-0">+91 98454 98118 | Mon–Sat, 8am–6pm</p>
+            </div>
+          </a>
+          <a href="mailto:vitalyearsmontessori@gmail.com" class="find-info-item text-decoration-none text-dark">
+            <div class="find-info-icon">📧</div>
+            <div>
+              <h6>Email Us</h6>
+              <p class="mb-0">vitalyearsmontessori@gmail.com</p>
+            </div>
+          </a>
+          <div class="find-info-item">
+            <div class="find-info-icon">🕐</div>
+            <div>
+              <h6>School Hours</h6>
+              <p>Monday – Friday: 8:30am – 3:30pm</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="find-form-card">
+            <h5>📝 Enquire Now — It's Free!</h5>
+            <form id="enquiryForm">
+              <input type="text" name="Parent Name" id="parent_name" class="form-control"
+                placeholder="Parent's Full Name *" required />
+              <input type="tel" name="Mobile Number" id="mobile" class="form-control" placeholder="Mobile Number *"
+                required />
+              <input type="email" name="Email Address" id="email" class="form-control" placeholder="Email Address" />
+              <input type="text" name="Child Name" id="child_name" class="form-control" placeholder="Child's Name *"
+                required />
+              <select name="Age Group" id="age_group" class="form-select">
+                <option value="">Child's Age Group</option>
+                <option value="1.5-2.5 years (Toddler)">1.5 – 2.5 years (Toddler)</option>
+                <option value="2.5-3.5 years (Casa)">2.5 – 3.5 years (Casa)</option>
+                <option value="3.5-5 years (Pre-Primary)">3.5 – 5 years (Pre-Primary)</option>
+                <option value="5-6 years (Kindergarten)">5 – 6 years (Kindergarten)</option>
+              </select>
+              <input type="text" name="City/Area" id="city" class="form-control" placeholder="Your City / Area" />
+              <button type="submit" class="find-submit" id="submitBtn"
+                style="background: #25D366; border-color: #25D366;">
+                <i class="bi bi-whatsapp me-2"></i>Enquire on WhatsApp →
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="news-section" id="news">
+    <div class="container">
+      <div class="text-center mb-5">
+        <div class="sec-label">📰 Stay Updated</div>
+        <div class="sec-title">News &amp; <span>Events</span></div>
+        <p class="sec-desc mx-auto">The latest happenings, workshops and celebrations at Vitalyears.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="news-card">
+            <div class="news-img">
+              <img src="images/vitalmontassi/img_7.png" alt="Annual Day Celebration">
+              <div class="news-date">JAN<br />28<br />2026</div>
+            </div>
+            <div class="news-body"><span class="news-tag">Event</span>
+              <h6>Annual Day Celebration 2026</h6>
+              <p>A spectacular evening of music, dance and talent showcased by our little stars!</p><a href="#"
+                class="news-read">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="news-card">
+            <div class="news-img">
+              <img src="images/vitalmontassi/img_4.png" alt="Parent Workshop">
+              <div class="news-date">FEB<br />10<br />2026</div>
+            </div>
+            <div class="news-body"><span class="news-tag">Workshop</span>
+              <h6>Parent Workshop: The Montessori Way at Home</h6>
+              <p>Learn how to extend Montessori principles into your home and daily routines.</p><a href="#"
+                class="news-read">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="news-card">
+            <div class="news-img">
+              <img src="images/vitalmontassi/img_3.png" alt="Admissions Open">
+              <div class="news-date">MAR<br />01<br />2026</div>
+            </div>
+            <div class="news-body"><span class="news-tag">Admissions</span>
+              <h6>Admissions Open for 2025–26</h6>
+              <p>Limited seats available across all age groups. Book your visit today!</p><a href="#contact"
+                class="news-read">Enquire Now <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <img src="images/VitalYears_logo.png" alt="Vitalyears Montessori"
+              style="max-height: 50px; width: auto; margin-bottom: 10px; background: rgba(255,255,255,0.1); padding: 5px; border-radius: 8px;">
+          </div>
+          <p class="footer-desc">Nurturing curious, confident and compassionate children through authentic Montessori
+            education in Bangalore.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/VitalYearsMontessori?mibextid=rS40aB7S9Ucbxw6v" target="_blank"><i
+                class="bi bi-facebook"></i></a>
+            <a href="https://wa.me/919845498118" target="_blank"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <div class="footer-heading">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="#home"><i class="bi bi-chevron-right"></i>Home</a></li>
+            <li><a href="#programs"><i class="bi bi-chevron-right"></i>Programs</a></li>
+            <li><a href="#why-us"><i class="bi bi-chevron-right"></i>About Us</a></li>
+            <li><a href="#gallery"><i class="bi bi-chevron-right"></i>Gallery</a></li>
+            <li><a href="#news"><i class="bi bi-chevron-right"></i>News</a></li>
+            <li><a href="#contact"><i class="bi bi-chevron-right"></i>Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <div class="footer-heading">Programs</div>
+          <ul class="footer-links">
+            <li><a href="#programs"><i class="bi bi-chevron-right"></i>Toddler</a></li>
+            <li><a href="#programs"><i class="bi bi-chevron-right"></i>Casa dei Bambini</a></li>
+            <li><a href="#programs"><i class="bi bi-chevron-right"></i>Pre-Primary</a></li>
+            <li><a href="#programs"><i class="bi bi-chevron-right"></i>Kindergarten</a></li>
+            <li><a href="#contact"><i class="bi bi-chevron-right"></i>Admissions</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-heading">Contact Us</div>
+          <div class="footer-contact-item"><i class="bi bi-geo-alt-fill"></i><a
+              href="https://www.google.com/maps/search/?api=1&query=Vitalyears+Montessori+Kasavanahalli+Sarjapur+Road+Bangalore"
+              target="_blank" class="text-reset text-decoration-none">R1 owners court layout west kasavanahalli sarjapur
+              road Bangalore, 560035</a></div>
+          <div class="footer-contact-item"><i class="bi bi-telephone-fill"></i><a href="tel:+919845498118"
+              class="text-reset text-decoration-none">+91 98454 98118</a></div>
+          <div class="footer-contact-item"><i class="bi bi-envelope-fill"></i><a
+              href="mailto:vitalyearsmontessori@gmail.com"
+              class="text-reset text-decoration-none">vitalyearsmontessori@gmail.com</a></div>
+          <div class="footer-contact-item"><i class="bi bi-clock-fill"></i><span>Mon – Fri: 8:30am – 3:30pm</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© 2020 Vitalyears Montessori School. All rights reserved. | Made with ❤️ for little
+        learners.</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox removed as per request -->
+
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    /* HERO SLIDER */
+    const slides = document.querySelectorAll('.hero-slide'), dots = document.querySelectorAll('.slider-dot');
+    let cur = 0, timer;
+    function slideSet(n) { slides[cur].style.display = 'none'; dots[cur].classList.remove('active'); cur = (n + slides.length) % slides.length; slides[cur].style.display = ''; dots[cur].classList.add('active'); resetTimer(); }
+    function slideGo(d) { slideSet(cur + d); }
+    function resetTimer() { clearInterval(timer); timer = setInterval(() => slideGo(1), 5000); }
+    resetTimer();
+
+    /* LIGHTBOX IMAGES DATA */
+    const imgs = [
+      { src: 'images/vitalmontassi/image1.jpg', cap: '🏠 Outside – Learning Spaces', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image2.jpg', cap: '🏠 Outside – Outdoor Play', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image3.jpg', cap: '🏠 Outside – Garden Activities', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image4.jpg', cap: '🏠 Outside – School Environment', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image5.jpg', cap: '🏠 Outside – Classroom Fun', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image6.jpg', cap: '🏠 Outside – Creative Learning', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image7.jpg', cap: '🏠 Outside – Hands-On Work', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image8.jpg', cap: '🏠 Outside – Nature Walk', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image9.jpg', cap: '🏠 Outside – School Entrance', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image10.jpg', cap: '🏠 Outside – Outdoor Exploration', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image11.jpg', cap: '🏠 Outside – Morning Activities', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image12.jpg', cap: '🏠 Outside – School Building', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image13.jpg', cap: '🏠 Outside – Play Ground', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image14.jpg', cap: '🏠 Outside – Learning Area', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image15.jpg', cap: '🏠 Outside – Garden View', cat: 'Outside' },
+      { src: 'images/vitalmontassi/image16.jpg', cap: '🎮 Play Area – Fun Times', cat: 'play' },
+      { src: 'images/vitalmontassi/image17.jpg', cap: '🎮 Play Area – Indoor Games', cat: 'play' },
+      { src: 'images/vitalmontassi/image18.jpg', cap: '🎮 Play Area – Group Play', cat: 'play' },
+      { src: 'images/vitalmontassi/image19.jpg', cap: '🎮 Play Area – Creative Corner', cat: 'play' },
+      { src: 'images/vitalmontassi/image20.jpg', cap: '🎮 Play Area – Adventure Zone', cat: 'play' },
+      { src: 'images/vitalmontassi/image21.jpg', cap: '🎮 Play Area – Joyful Learning', cat: 'play' },
+      { src: 'images/vitalmontassi/image22.jpg', cap: '🎮 Play Area – Discovery Area', cat: 'play' },
+      { src: 'images/vitalmontassi/image23.jpg', cap: '🎮 Play Area – Sensorial Play', cat: 'play' },
+      { src: 'images/vitalmontassi/image24.jpg', cap: '🎮 Play Area – Quiet Work', cat: 'play' },
+      { src: 'images/vitalmontassi/image25.jpg', cap: '🎮 Play Area – Skill Building', cat: 'play' },
+      { src: 'images/vitalmontassi/image26.jpg', cap: '🎮 Play Area – Creative Arts', cat: 'play' },
+      { src: 'images/vitalmontassi/image27.jpg', cap: '🎮 Play Area – Social Interaction', cat: 'play' },
+      { src: 'images/vitalmontassi/image28.jpg', cap: '🎮 Play Area – Team Play', cat: 'play' },
+      { src: 'images/vitalmontassi/image29.jpg', cap: '🎮 Play Area – Exploration', cat: 'play' },
+      { src: 'images/vitalmontassi/image30.jpg', cap: '🎮 Play Area – Discovery', cat: 'play' },
+      { src: 'images/vitalmontassi/image31.jpg', cap: '🎓 Activities – Playful Discovery', cat: 'Activities' },
+      { src: 'images/vitalmontassi/image32.jpg', cat: 'Activities – Focus & Learn', cat: 'Activities' },
+      { src: 'images/vitalmontassi/image33.jpg', cap: '🎓 Activities – Creative Play', cat: 'Activities' },
+      { src: 'images/vitalmontassi/image34.jpg', cap: '🎓 Activities – Group Activity', cat: 'Activities' },
+      { src: 'images/vitalmontassi/image35.jpg', cap: '🎓 Activities – Circle Time', cat: 'Activities' },
+      { src: 'images/vitalmontassi/image36.jpg', cap: '🎓 Activities – Hands-on Learning', cat: 'Activities' },
+      { src: 'images/vitalmontassi/image37.jpg', cap: '🎓 Activities – Math Exploration', cat: 'Activities' },
+      { src: 'images/vitalmontassi/image38.jpg', cap: '🎓 Activities – Class Group', cat: 'Activities' },
+      { src: 'images/vitalmontassi/image39.jpg', cap: '🎓 Activities – Quiet Work', cat: 'Activities' },
+      { src: 'images/vitalmontassi/image40.jpg', cap: '🎓 Activities – Growing Together', cat: 'Activities' }
+    ];
+
+    /* DYNAMIC GALLERY GRID */
+    const grid = document.getElementById('galGrid');
+    function renderGallery() {
+      grid.innerHTML = '';
+      // On home page, maybe only show 12 to keep it clean, but let's show all if that's what user wants
+      // Let's show all since the user said "display what are there"
+      imgs.forEach((img, index) => {
+        const col = document.createElement('div');
+        col.className = `col-6 col-md-4 col-lg-3 gal-item`;
+        col.dataset.cat = img.cat;
+
+        let pillColor = 'var(--blue)';
+        if (img.cat === 'play') pillColor = 'var(--green)';
+        if (img.cat === 'Activities') pillColor = 'var(--red)';
+
+        col.innerHTML = `
+            <div class="gal-card">
+              <img src="${img.src}" alt="Gallery ${index + 1}">
+              <div class="gal-overlay"><span>${img.cap.split(' – ')[1] || img.cap}</span></div>
+            </div>`;
+        grid.appendChild(col);
+      });
+    }
+    renderGallery();
+
+    /* GALLERY FILTER REMOVED */
+
+    /* LIGHTBOX REMOVED */
+
+    /* SCROLL TOP */
+    window.addEventListener('scroll', () => document.getElementById('scrollTop').classList.toggle('show', window.scrollY > 300));
+
+    // Carousel is handled by Bootstrap data attributes
+
+    /* ENQUIRY FORM SUBMISSION (FormSubmit.co) */
+    document.getElementById('enquiryForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const formData = new FormData(this);
+      const data = Object.fromEntries(formData.entries());
+
+      const whatsappNumber = "919845498118";
+      let message = "Hi Vitalyears Montessori, I have a new enquiry from your website:\n\n";
+      message += "*Parent Name:* " + data['Parent Name'] + "\n";
+      message += "*Mobile:* " + data['Mobile Number'] + "\n";
+      message += "*Email:* " + (data['Email Address'] || 'N/A') + "\n";
+      message += "*Child Name:* " + data['Child Name'] + "\n";
+      message += "*Age Group:* " + (data['Age Group'] || 'N/A') + "\n";
+      message += "*City/Area:* " + (data['City/Area'] || 'N/A') + "\n";
+
+      const whatsappUrl = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
+      window.open(whatsappUrl, '_blank');
+
+      this.reset();
+    });
+  </script>
+</body>
+
+</html>
